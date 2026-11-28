@@ -28,11 +28,11 @@ threads_api is a personal tool operated by a single creator to research topics f
 ## Data retention and deletion
 
 - Reports are deleted or overwritten within 90 days.
-- To request deletion of any data related to you, email kazamizero@gmail.com. We will respond within 30 days.
+- To request deletion of any data related to you, email winterdeng0@gmail.com. We will respond within 30 days.
 
 ## Contact
 
-kazamizero@gmail.com
+winterdeng0@gmail.com
 
 ---
 
@@ -45,4 +45,4 @@ threads_api 是個人創作者用來研究題材的工具，只有經營者本�
 - **存取的資料**：經營者自己的 Threads 帳號資料與貼文成效；Threads 關鍵字搜尋 API 回傳的公開貼文（關鍵字如「薪水」、「房租」）。
 - **用途**：統計各關鍵字近期在公開貼文中被提及的次數，判斷大家正在討論的題材；私人報告中最多列出三則貼文摘錄作為例子。不用於廣告、建立使用者輪廓或聯繫使用者，也不代任何人發文、回覆或互動。
 - **儲存**：只保存各關鍵字的統計數字和簡短摘錄，存放在經營者的電腦，不保存其他使用者的帳號名稱、ID 或個人資料，不分享或出售給第三方。
-- **保存與刪除**：報告於 90 天內刪除或覆蓋。如需刪除與您有關的資料，請寫信至 kazamizero@gmail.com，30 天內回覆。
+- **保存與刪除**：報告於 90 天內刪除或覆蓋。如需刪除與您有關的資料，請寫信至 winterdeng0@gmail.com，30 天內回覆。
